@@ -26,17 +26,27 @@ mobilfreundlich. Neue Stellen des Tages stehen oben und sind mit „NEU" markier
 
 ### Lokal
 
+**Windows (einfachste Variante):** Projektordner herunterladen (Code → Download ZIP, entpacken),
+dann einfach **`run.bat` doppelklicken**. Die Liste wird aktualisiert und der Browser öffnet sich.
+
+**Konsole (Windows/macOS/Linux):**
+
 ```bash
-python3 agent.py
+python agent.py       # Windows
+python3 agent.py      # macOS/Linux
 ```
 
 Erzeugt `output/index.html`, `output/jobs.md` und `output/jobs.csv`.
+
 Für tägliche Lokal-Ausführung (Linux/macOS, 07:30):
 
 ```bash
 crontab -e
 # 30 7 * * * cd /pfad/zu/grafik-jobs-agent && python3 agent.py
 ```
+
+Unter Windows geht das mit der Aufgabenplanung (`taskschd.msc`): neue Aufgabe →
+täglich 07:30 → Aktion: `run.bat` im Projektordner.
 
 ## Wie „neu" bestimmt wird
 
